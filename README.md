@@ -1,3 +1,9 @@
+# Deprecated
+
+This repository is now deprecated. Please use https://github.com/webrpc/vscode-ridl instead.
+
+---
+
 # vscode-ridl
 
 vscode-ridl is a Visual Studio Code extension designed to provide syntax highlighting support for RIDL files used in the webrpc library.
