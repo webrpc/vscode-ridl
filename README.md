@@ -1,6 +1,6 @@
 # Deprecated
 
-This repository is now deprecated. Please use https://github.com/webrpc/vscode-ridl instead.
+This repository is now deprecated. Please use https://github.com/webrpc/ridl-vscode instead.
 
 ---
 
